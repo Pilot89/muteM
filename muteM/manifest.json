@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "muteM",
+  "description": "خفّف موسيقى الخلفية وركّز على الكلام في يوتيوب. اضغط الأيقونة للتشغيل أو الإيقاف.",
+  "version": "1.0.0",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "tabCapture", "offscreen"],
+  "background": {"service_worker":"worker.js"},
+  "action": {"default_title":"muteM • اضغط لتخفيف الموسيقى في يوتيوب"},
+  "icons": {"16":"16.png","32":"32.png","48":"48.png","128":"128.png"},
+  "content_security_policy": {"extension_pages":"script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"}
+}
